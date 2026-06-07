@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PBT 01: HTML5 Fundamentals</title>
+</head>
+<body>
+    <!-- Thẻ Semantic: Header để chứa tiêu đề và menu -->
+    <header>
+        <h1>Bài tập Web Đầu Tiên Của Mình</h1>
+        <nav>
+            <ul>
+                <!-- Liên kết neo tới các phần trong trang -->
+                <li><a href="#about">Giới thiệu</a></li>
+                <li><a href="#schedule">Thời khóa biểu</a></li>
+                <li><a href="#references">Tham khảo</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Thẻ Semantic: Main chứa nội dung chính -->
+    <main>
+        <!-- Thẻ Semantic: Section chia nhóm nội dung -->
+        <section id="about">
+            <h2>Giới thiệu bản thân</h2>
+            <p>Chào mọi người, mình là một sinh viên mới bắt đầu học Web Development. Đây là bài tập về HTML5 đầu tiên của mình.</p>
+            <p>Trang web này rất cơ bản, chỉ sử dụng HTML thuần để thực hành <strong>cấu trúc HTML5</strong>, <strong>thẻ Semantic</strong>, <strong>Tables</strong> (bảng) và <strong>Links</strong> (liên kết).</p>
+        </section>
+
+        <section id="schedule">
+            <h2>Thời khóa biểu học tập</h2>
+            <!-- Bảng đơn giản -->
+            <table border="1" cellpadding="10" cellspacing="0">
+                <thead>
+                    <tr>
+                        <th>Thứ</th>
+                        <th>Sáng</th>
+                        <th>Chiều</th>
+                        <th>Tối</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Thứ 2</td>
+                        <td>HTML Cơ bản</td>
+                        <td>Thực hành Tags</td>
+                        <td>Nghỉ ngơi</td>
+                    </tr>
+                    <tr>
+                        <td>Thứ 3</td>
+                        <td>Semantic Web</td>
+                        <td>Tables & Links</td>
+                        <td>Làm bài tập PBT 01</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="references">
+            <h2>Tài liệu tham khảo (Links)</h2>
+            <ul>
+                <!-- Liên kết trỏ ra trang web bên ngoài -->
+                <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">MDN Web Docs - HTML</a></li>
+                <li><a href="https://www.w3schools.com/html/" target="_blank">W3Schools HTML Tutorial</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <!-- Thẻ Semantic: Footer cho phần chân trang -->
+    <footer>
+        <p>&copy; 2026 - Code by Sinh viên Web Dev tập sự</p>
+    </footer>
+</body>
+</html>
